@@ -1,3 +1,9 @@
+# Archived
+
+This project has been archived in favor of the more modern [Cryptography.Wrappers](https://github.com/steffenskov/Cryptography.Wrappers).
+
+
+
 # Ckode.Hashing
 A collection of simplified wrappers around the most commonly used hashing algorithms.
 
